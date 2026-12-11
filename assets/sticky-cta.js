@@ -2,7 +2,7 @@
  *
  * Add one line before </body>:
  *   Product page:
- *     <script src="/assets/sticky-cta.js" data-name="Supersonic" data-price="$45"
+ *     <script src="/assets/sticky-cta.js" data-name="Supersonic" data-price="$27"
  *       data-buy="https://...gumroad.com/l/xxx" data-try="#demo" data-try-label="Play it free"
  *       data-color="var(--text)" data-ink="var(--app)" defer></script>
  *   Home / press (hub):
@@ -109,9 +109,9 @@
     bar.innerHTML =
       '<div class="ss-txt"><b>Try free in your browser</b><small>No download, no signup</small></div>' +
       '<div class="ss-chips">' +
-        '<a href="/supersonic/#demo">Supersonic<span>Synth · $45</span></a>' +
-        '<a href="/dubcassette/#demo">Dubcassette<span>Tape echo · $60</span></a>' +
-        '<a href="/machmaster/#demo">Machmaster<span>Mastering · $90</span></a>' +
+        '<a href="/supersonic/#demo">Supersonic<span>Synth · $27</span></a>' +
+        '<a href="/dubcassette/#demo">Dubcassette<span>Tape echo · $36</span></a>' +
+        '<a href="/machmaster/#demo">Machmaster<span>Mastering · $54</span></a>' +
       '</div>' +
       '<button class="ss-x" type="button" aria-label="Hide">×</button>';
   } else {
